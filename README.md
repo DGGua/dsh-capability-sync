@@ -7,6 +7,8 @@
 
 DeepSeek Harness（DSH）设置面板插件：在 **设置 → 能力同步** 新增一个侧边栏小节，把当前已配置的模型与 [models.dev](https://models.dev) 的能力声明对齐，并提供一键写入。
 
+![能力同步设置面板](docs/screenshot.png)
+
 ### 功能
 
 - 列出所有已配置路由（llm-pi-ai 自定义路由、各适配器插件路由）及其模型；
