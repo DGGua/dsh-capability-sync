@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "能力同步",
+    "description": "在设置页新增侧边栏，从 models.dev 匹配已配置模型的推理档位与图片输入能力并一键写入。",
+    "detail": "docs/DETAIL.md"
+  }
+}

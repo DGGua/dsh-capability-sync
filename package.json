@@ -1,0 +1,57 @@
+{
+  "name": "dsh-capability-sync",
+  "version": "0.1.0",
+  "description": "Sync configured model capabilities (reasoning efforts & vision input) with models.dev from a DeepSeek Harness settings section",
+  "type": "module",
+  "license": "MIT",
+  "author": "DGGua",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DGGua/dsh-capability-sync.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "models.dev",
+    "reasoning",
+    "vision",
+    "plugin"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}
