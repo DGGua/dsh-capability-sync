@@ -41,8 +41,11 @@ dsh plugin --profile web add dsh-capability-sync
 ### 开发
 
 ```sh
-npm test   # node --test，纯函数离线回归（匹配、建议生成、写入 op 构造）
+npm run typecheck   # tsc --strict
+npm test            # esbuild 打包 client.js，再跑纯函数回归
 ```
+
+源码在 `src/`（TypeScript）。`client.js` 是打包产物，格式与 DSH 客户端模块加载器一致（`window.__ModuleLoader__.load`），`react` 由宿主模块表注入，不打进包内。
 
 <a id="english"></a>
 ## English
